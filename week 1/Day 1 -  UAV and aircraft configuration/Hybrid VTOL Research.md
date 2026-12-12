@@ -1,5 +1,6 @@
 # NASA Greased Lightning GL-10  
-<img src="image.png" alt="Screenshot 1" width="400">
+
+<img src="image.png" width="400">  
 
 NASA’s Greased Lightning GL-10 was an experimental unmanned tilt-wing aircraft developed at NASA Langley Research Center to combine helicopter-like vertical takeoff and landing (VTOL) with efficient airplane-like cruise.  
 
